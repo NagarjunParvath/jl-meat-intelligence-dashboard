@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T10:34:18",
-  "report_date": "December 03, 2026",
+  "generated_at": "2026-12-05T02:55:36",
+  "report_date": "December 04, 2026",
   "sklearn_available": true,
   "min_gbm_obs": 180,
   "model_note": "Per-cut: quantile Gradient Boosting trained on real history when >= 180 observations AND beats seasonal-na\u00efve baseline on held-out walk-forward test. Otherwise parametric seasonal-drift fallback. Every cut shows its `model` tag and \u2014 if GBM \u2014 its `backtest` RMSE comparison.",
@@ -8,7 +8,9 @@
   "cuts_on_gbm": [
     "85CL",
     "50CL",
+    "65CL",
     "pork_trim_72",
+    "pork_trim_42",
     "pork_belly_13_17",
     "pork_loin"
   ],
@@ -20,30 +22,32 @@
     "chix_thigh_bs",
     "chix_thigh_bonein",
     "chix_legs",
-    "chix_msc"
+    "chix_msc",
+    "turk_breast_bs",
+    "turk_thigh_bs"
   ],
   "forecasts": {
     "85CL": {
       "name": "85CL Lean Ground Beef",
       "source_report": "LM_XB401",
-      "anchor_cwt": 280.43,
-      "anchor_lb": 2.8043,
+      "anchor_cwt": 273.14,
+      "anchor_lb": 2.7314,
       "unit": "cwt",
       "history_points": 1221,
       "prior_day_cwt": 409.2,
       "prior_day_lb": 4.092,
-      "range_52w_low_cwt": 280.43,
+      "range_52w_low_cwt": 273.14,
       "range_52w_high_cwt": 409.2,
-      "range_52w_low_lb": 2.8043,
+      "range_52w_low_lb": 2.7314,
       "range_52w_high_lb": 4.092,
-      "range_52w_points": 99,
+      "range_52w_points": 98,
       "chart_hist_cwt": [
         409.2,
         409.2,
         409.2,
         409.2,
         409.2,
-        280.43
+        273.14
       ],
       "chart_hist_lb": [
         4.092,
@@ -51,106 +55,106 @@
         4.092,
         4.092,
         4.092,
-        2.8043
+        2.7314
       ],
-      "delta_day_cwt": -128.77,
-      "delta_day_pct": -31.47,
+      "delta_day_cwt": -136.06,
+      "delta_day_pct": -33.25,
       "model": "quantile_gbm_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 348.22,
+          "p10_cwt": 353.27,
           "p50_cwt": 383.39,
           "p90_cwt": 395.85,
-          "p10_lb": 3.4822,
+          "p10_lb": 3.5327,
           "p50_lb": 3.8339,
           "p90_lb": 3.9585
         },
         "4w": {
-          "p10_cwt": 343.46,
+          "p10_cwt": 340.99,
           "p50_cwt": 369.56,
-          "p90_cwt": 385.0,
-          "p10_lb": 3.4346,
+          "p90_cwt": 385.02,
+          "p10_lb": 3.4099,
           "p50_lb": 3.6956,
-          "p90_lb": 3.85
+          "p90_lb": 3.8502
         },
         "26w": {
-          "p10_cwt": 380.3,
-          "p50_cwt": 389.2,
-          "p90_cwt": 404.51,
-          "p10_lb": 3.803,
-          "p50_lb": 3.892,
-          "p90_lb": 4.0451
+          "p10_cwt": 382.39,
+          "p50_cwt": 390.43,
+          "p90_cwt": 404.53,
+          "p10_lb": 3.8239,
+          "p50_lb": 3.9043,
+          "p90_lb": 4.0453
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 283.45,
-          "p50_cwt": 372.26,
+          "p10_cwt": 274.72,
+          "p50_cwt": 372.74,
           "p90_cwt": 401.6,
-          "p10_lb": 2.8345,
-          "p50_lb": 3.7226,
+          "p10_lb": 2.7472,
+          "p50_lb": 3.7274,
           "p90_lb": 4.016
         },
         {
           "week": 4,
-          "p10_cwt": 343.46,
+          "p10_cwt": 340.99,
           "p50_cwt": 369.56,
-          "p90_cwt": 385.0,
-          "p10_lb": 3.4346,
+          "p90_cwt": 385.02,
+          "p10_lb": 3.4099,
           "p50_lb": 3.6956,
-          "p90_lb": 3.85
+          "p90_lb": 3.8502
         },
         {
           "week": 17,
-          "p10_cwt": 368.02,
+          "p10_cwt": 365.89,
           "p50_cwt": 389.83,
           "p90_cwt": 395.36,
-          "p10_lb": 3.6802,
+          "p10_lb": 3.6589,
           "p50_lb": 3.8983,
           "p90_lb": 3.9536
         },
         {
           "week": 21,
-          "p10_cwt": 379.49,
+          "p10_cwt": 374.67,
           "p50_cwt": 390.76,
           "p90_cwt": 405.57,
-          "p10_lb": 3.7949,
+          "p10_lb": 3.7467,
           "p50_lb": 3.9076,
           "p90_lb": 4.0557
         },
         {
           "week": 26,
-          "p10_cwt": 380.3,
-          "p50_cwt": 389.2,
-          "p90_cwt": 404.51,
-          "p10_lb": 3.803,
-          "p50_lb": 3.892,
-          "p90_lb": 4.0451
+          "p10_cwt": 382.39,
+          "p50_cwt": 390.43,
+          "p90_cwt": 404.53,
+          "p10_lb": 3.8239,
+          "p50_lb": 3.9043,
+          "p90_lb": 4.0453
         }
       ],
       "backtest": {
         "1w": {
-          "gbm_rmse_cwt": 14.44,
-          "seasonal_naive_rmse_cwt": 51.56,
+          "gbm_rmse_cwt": 14.82,
+          "seasonal_naive_rmse_cwt": 51.6,
           "gbm_beats_baseline": true,
           "test_size": 146
         },
         "4w": {
-          "gbm_rmse_cwt": 25.03,
-          "seasonal_naive_rmse_cwt": 50.12,
+          "gbm_rmse_cwt": 25.23,
+          "seasonal_naive_rmse_cwt": 50.15,
           "gbm_beats_baseline": true,
           "test_size": 142
         },
         "13w": {
-          "gbm_rmse_cwt": 54.94,
-          "seasonal_naive_rmse_cwt": 48.14,
+          "gbm_rmse_cwt": 54.99,
+          "seasonal_naive_rmse_cwt": 48.18,
           "gbm_beats_baseline": false,
           "test_size": 129
         },
         "26w": {
-          "gbm_rmse_cwt": 38.67,
-          "seasonal_naive_rmse_cwt": 48.58,
+          "gbm_rmse_cwt": 38.76,
+          "seasonal_naive_rmse_cwt": 48.62,
           "gbm_beats_baseline": true,
           "test_size": 111
         }
@@ -159,24 +163,24 @@
     "50CL": {
       "name": "50CL Fat Trim",
       "source_report": "LM_XB401",
-      "anchor_cwt": 83.41,
-      "anchor_lb": 0.8341,
+      "anchor_cwt": 90.83,
+      "anchor_lb": 0.9083,
       "unit": "cwt",
       "history_points": 1185,
       "prior_day_cwt": 180.45,
       "prior_day_lb": 1.8045,
-      "range_52w_low_cwt": 83.41,
+      "range_52w_low_cwt": 90.83,
       "range_52w_high_cwt": 197.14,
-      "range_52w_low_lb": 0.8341,
+      "range_52w_low_lb": 0.9083,
       "range_52w_high_lb": 1.9714,
-      "range_52w_points": 99,
+      "range_52w_points": 98,
       "chart_hist_cwt": [
         180.45,
         180.45,
         180.45,
         180.45,
         180.45,
-        83.41
+        90.83
       ],
       "chart_hist_lb": [
         1.8045,
@@ -184,114 +188,273 @@
         1.8045,
         1.8045,
         1.8045,
-        0.8341
+        0.9083
       ],
-      "delta_day_cwt": -97.04,
-      "delta_day_pct": -53.78,
+      "delta_day_cwt": -89.62,
+      "delta_day_pct": -49.66,
       "model": "quantile_gbm_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 138.61,
-          "p50_cwt": 161.11,
+          "p10_cwt": 127.11,
+          "p50_cwt": 160.99,
           "p90_cwt": 173.02,
-          "p10_lb": 1.3861,
-          "p50_lb": 1.6111,
+          "p10_lb": 1.2711,
+          "p50_lb": 1.6099,
           "p90_lb": 1.7302
         },
         "4w": {
-          "p10_cwt": 142.81,
+          "p10_cwt": 146.01,
           "p50_cwt": 146.06,
           "p90_cwt": 158.89,
-          "p10_lb": 1.4281,
+          "p10_lb": 1.4601,
           "p50_lb": 1.4606,
           "p90_lb": 1.5889
         },
         "26w": {
-          "p10_cwt": 84.55,
-          "p50_cwt": 92.15,
+          "p10_cwt": 87.18,
+          "p50_cwt": 91.56,
           "p90_cwt": 169.04,
-          "p10_lb": 0.8455,
-          "p50_lb": 0.9215,
+          "p10_lb": 0.8718,
+          "p50_lb": 0.9156,
           "p90_lb": 1.6904
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 88.74,
+          "p10_cwt": 95.82,
           "p50_cwt": 159.01,
           "p90_cwt": 185.69,
-          "p10_lb": 0.8874,
+          "p10_lb": 0.9582,
           "p50_lb": 1.5901,
           "p90_lb": 1.8569
         },
         {
           "week": 4,
-          "p10_cwt": 142.81,
+          "p10_cwt": 146.01,
           "p50_cwt": 146.06,
           "p90_cwt": 158.89,
-          "p10_lb": 1.4281,
+          "p10_lb": 1.4601,
           "p50_lb": 1.4606,
           "p90_lb": 1.5889
         },
         {
           "week": 26,
-          "p10_cwt": 84.55,
-          "p50_cwt": 92.15,
+          "p10_cwt": 87.18,
+          "p50_cwt": 91.56,
           "p90_cwt": 169.04,
-          "p10_lb": 0.8455,
-          "p50_lb": 0.9215,
+          "p10_lb": 0.8718,
+          "p50_lb": 0.9156,
           "p90_lb": 1.6904
         }
       ],
       "backtest": {
         "1w": {
-          "gbm_rmse_cwt": 22.48,
-          "seasonal_naive_rmse_cwt": 64.23,
+          "gbm_rmse_cwt": 22.3,
+          "seasonal_naive_rmse_cwt": 64.24,
           "gbm_beats_baseline": true,
           "test_size": 139
         },
         "4w": {
-          "gbm_rmse_cwt": 53.45,
-          "seasonal_naive_rmse_cwt": 64.83,
+          "gbm_rmse_cwt": 53.38,
+          "seasonal_naive_rmse_cwt": 64.85,
           "gbm_beats_baseline": true,
           "test_size": 135
         },
         "13w": {
-          "gbm_rmse_cwt": 75.01,
-          "seasonal_naive_rmse_cwt": 66.71,
+          "gbm_rmse_cwt": 75.0,
+          "seasonal_naive_rmse_cwt": 66.73,
           "gbm_beats_baseline": false,
           "test_size": 123
         },
         "26w": {
-          "gbm_rmse_cwt": 53.47,
-          "seasonal_naive_rmse_cwt": 64.35,
+          "gbm_rmse_cwt": 53.43,
+          "seasonal_naive_rmse_cwt": 64.37,
           "gbm_beats_baseline": true,
           "test_size": 104
+        }
+      }
+    },
+    "65CL": {
+      "name": "65CL Lean",
+      "source_report": "LM_XB401",
+      "anchor_cwt": 152.67,
+      "anchor_lb": 1.5267,
+      "unit": "cwt",
+      "history_points": 701,
+      "prior_day_cwt": 252.87,
+      "prior_day_lb": 2.5287,
+      "range_52w_low_cwt": 152.67,
+      "range_52w_high_cwt": 252.87,
+      "range_52w_low_lb": 1.5267,
+      "range_52w_high_lb": 2.5287,
+      "range_52w_points": 75,
+      "chart_hist_cwt": [
+        252.87,
+        252.87,
+        252.87,
+        252.87,
+        252.87,
+        152.67
+      ],
+      "chart_hist_lb": [
+        2.5287,
+        2.5287,
+        2.5287,
+        2.5287,
+        2.5287,
+        1.5267
+      ],
+      "delta_day_cwt": -100.2,
+      "delta_day_pct": -39.63,
+      "model": "quantile_gbm_v1",
+      "horizons": {
+        "1w": {
+          "p10_cwt": 178.09,
+          "p50_cwt": 200.76,
+          "p90_cwt": 226.92,
+          "p10_lb": 1.7809,
+          "p50_lb": 2.0076,
+          "p90_lb": 2.2692
+        },
+        "4w": {
+          "p10_cwt": 191.37,
+          "p50_cwt": 213.09,
+          "p90_cwt": 220.93,
+          "p10_lb": 1.9137,
+          "p50_lb": 2.1309,
+          "p90_lb": 2.2093
+        },
+        "13w": {
+          "p10_cwt": 188.63,
+          "p50_cwt": 214.9,
+          "p90_cwt": 232.11,
+          "p10_lb": 1.8863,
+          "p50_lb": 2.149,
+          "p90_lb": 2.3211
+        },
+        "26w": {
+          "p10_cwt": 196.18,
+          "p50_cwt": 228.86,
+          "p90_cwt": 236.13,
+          "p10_lb": 1.9618,
+          "p50_lb": 2.2886,
+          "p90_lb": 2.3613
+        }
+      },
+      "curve": [
+        {
+          "week": 0,
+          "p10_cwt": 154.11,
+          "p50_cwt": 218.55,
+          "p90_cwt": 247.57,
+          "p10_lb": 1.5411,
+          "p50_lb": 2.1855,
+          "p90_lb": 2.4757
+        },
+        {
+          "week": 4,
+          "p10_cwt": 191.37,
+          "p50_cwt": 213.09,
+          "p90_cwt": 220.93,
+          "p10_lb": 1.9137,
+          "p50_lb": 2.1309,
+          "p90_lb": 2.2093
+        },
+        {
+          "week": 8,
+          "p10_cwt": 203.35,
+          "p50_cwt": 222.06,
+          "p90_cwt": 231.66,
+          "p10_lb": 2.0335,
+          "p50_lb": 2.2206,
+          "p90_lb": 2.3166
+        },
+        {
+          "week": 13,
+          "p10_cwt": 188.63,
+          "p50_cwt": 214.9,
+          "p90_cwt": 232.11,
+          "p10_lb": 1.8863,
+          "p50_lb": 2.149,
+          "p90_lb": 2.3211
+        },
+        {
+          "week": 17,
+          "p10_cwt": 195.82,
+          "p50_cwt": 206.43,
+          "p90_cwt": 226.52,
+          "p10_lb": 1.9582,
+          "p50_lb": 2.0643,
+          "p90_lb": 2.2652
+        },
+        {
+          "week": 21,
+          "p10_cwt": 168.18,
+          "p50_cwt": 208.39,
+          "p90_cwt": 235.67,
+          "p10_lb": 1.6818,
+          "p50_lb": 2.0839,
+          "p90_lb": 2.3567
+        },
+        {
+          "week": 26,
+          "p10_cwt": 196.18,
+          "p50_cwt": 228.86,
+          "p90_cwt": 236.13,
+          "p10_lb": 1.9618,
+          "p50_lb": 2.2886,
+          "p90_lb": 2.3613
+        }
+      ],
+      "backtest": {
+        "1w": {
+          "gbm_rmse_cwt": 20.39,
+          "seasonal_naive_rmse_cwt": 41.68,
+          "gbm_beats_baseline": true,
+          "test_size": 73
+        },
+        "4w": {
+          "gbm_rmse_cwt": 20.68,
+          "seasonal_naive_rmse_cwt": 42.47,
+          "gbm_beats_baseline": true,
+          "test_size": 68
+        },
+        "13w": {
+          "gbm_rmse_cwt": 35.06,
+          "seasonal_naive_rmse_cwt": 39.13,
+          "gbm_beats_baseline": true,
+          "test_size": 56
+        },
+        "26w": {
+          "gbm_rmse_cwt": 21.82,
+          "seasonal_naive_rmse_cwt": 28.55,
+          "gbm_beats_baseline": true,
+          "test_size": 38
         }
       }
     },
     "pork_trim_72": {
       "name": "72% Pork Trim",
       "source_report": "LM_PK602",
-      "anchor_cwt": 51.36,
-      "anchor_lb": 0.5136,
+      "anchor_cwt": 50.01,
+      "anchor_lb": 0.5001,
       "unit": "cwt",
       "history_points": 1279,
       "prior_day_cwt": 105.86,
       "prior_day_lb": 1.0586,
-      "range_52w_low_cwt": 51.36,
+      "range_52w_low_cwt": 50.01,
       "range_52w_high_cwt": 119.32,
-      "range_52w_low_lb": 0.5136,
+      "range_52w_low_lb": 0.5001,
       "range_52w_high_lb": 1.1932,
-      "range_52w_points": 103,
+      "range_52w_points": 102,
       "chart_hist_cwt": [
         105.86,
         105.86,
         105.86,
         105.86,
         105.86,
-        51.36
+        50.01
       ],
       "chart_hist_lb": [
         1.0586,
@@ -299,149 +462,308 @@
         1.0586,
         1.0586,
         1.0586,
-        0.5136
+        0.5001
       ],
-      "delta_day_cwt": -54.5,
-      "delta_day_pct": -51.48,
+      "delta_day_cwt": -55.85,
+      "delta_day_pct": -52.76,
       "model": "quantile_gbm_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 84.0,
-          "p50_cwt": 92.63,
+          "p10_cwt": 85.8,
+          "p50_cwt": 92.46,
           "p90_cwt": 106.83,
-          "p10_lb": 0.84,
-          "p50_lb": 0.9263,
+          "p10_lb": 0.858,
+          "p50_lb": 0.9246,
           "p90_lb": 1.0683
         },
         "4w": {
-          "p10_cwt": 101.2,
+          "p10_cwt": 101.62,
           "p50_cwt": 107.14,
           "p90_cwt": 108.59,
-          "p10_lb": 1.012,
+          "p10_lb": 1.0162,
           "p50_lb": 1.0714,
           "p90_lb": 1.0859
         },
         "13w": {
-          "p10_cwt": 105.13,
+          "p10_cwt": 104.51,
           "p50_cwt": 110.44,
           "p90_cwt": 111.42,
-          "p10_lb": 1.0513,
+          "p10_lb": 1.0451,
           "p50_lb": 1.1044,
           "p90_lb": 1.1142
         },
         "26w": {
-          "p10_cwt": 103.59,
+          "p10_cwt": 98.85,
           "p50_cwt": 110.78,
-          "p90_cwt": 126.37,
-          "p10_lb": 1.0359,
+          "p90_cwt": 126.33,
+          "p10_lb": 0.9885,
           "p50_lb": 1.1078,
-          "p90_lb": 1.2637
+          "p90_lb": 1.2633
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 60.42,
-          "p50_cwt": 102.37,
+          "p10_cwt": 54.66,
+          "p50_cwt": 102.06,
           "p90_cwt": 107.07,
-          "p10_lb": 0.6042,
-          "p50_lb": 1.0237,
+          "p10_lb": 0.5466,
+          "p50_lb": 1.0206,
           "p90_lb": 1.0707
         },
         {
           "week": 4,
-          "p10_cwt": 101.2,
+          "p10_cwt": 101.62,
           "p50_cwt": 107.14,
           "p90_cwt": 108.59,
-          "p10_lb": 1.012,
+          "p10_lb": 1.0162,
           "p50_lb": 1.0714,
           "p90_lb": 1.0859
         },
         {
           "week": 13,
-          "p10_cwt": 105.13,
+          "p10_cwt": 104.51,
           "p50_cwt": 110.44,
           "p90_cwt": 111.42,
-          "p10_lb": 1.0513,
+          "p10_lb": 1.0451,
           "p50_lb": 1.1044,
           "p90_lb": 1.1142
         },
         {
           "week": 17,
-          "p10_cwt": 81.04,
-          "p50_cwt": 114.06,
-          "p90_cwt": 119.08,
-          "p10_lb": 0.8104,
-          "p50_lb": 1.1406,
-          "p90_lb": 1.1908
+          "p10_cwt": 80.84,
+          "p50_cwt": 115.56,
+          "p90_cwt": 119.09,
+          "p10_lb": 0.8084,
+          "p50_lb": 1.1556,
+          "p90_lb": 1.1909
         },
         {
           "week": 21,
-          "p10_cwt": 102.15,
-          "p50_cwt": 127.38,
-          "p90_cwt": 129.4,
-          "p10_lb": 1.0215,
-          "p50_lb": 1.2738,
-          "p90_lb": 1.294
+          "p10_cwt": 107.24,
+          "p50_cwt": 128.23,
+          "p90_cwt": 129.88,
+          "p10_lb": 1.0724,
+          "p50_lb": 1.2823,
+          "p90_lb": 1.2988
         },
         {
           "week": 26,
-          "p10_cwt": 103.59,
+          "p10_cwt": 98.85,
           "p50_cwt": 110.78,
-          "p90_cwt": 126.37,
-          "p10_lb": 1.0359,
+          "p90_cwt": 126.33,
+          "p10_lb": 0.9885,
           "p50_lb": 1.1078,
-          "p90_lb": 1.2637
+          "p90_lb": 1.2633
         }
       ],
       "backtest": {
         "1w": {
-          "gbm_rmse_cwt": 11.3,
-          "seasonal_naive_rmse_cwt": 15.54,
+          "gbm_rmse_cwt": 11.34,
+          "seasonal_naive_rmse_cwt": 15.56,
           "gbm_beats_baseline": true,
           "test_size": 156
         },
         "4w": {
-          "gbm_rmse_cwt": 10.53,
-          "seasonal_naive_rmse_cwt": 15.23,
+          "gbm_rmse_cwt": 10.58,
+          "seasonal_naive_rmse_cwt": 15.25,
           "gbm_beats_baseline": true,
           "test_size": 152
         },
         "13w": {
-          "gbm_rmse_cwt": 12.52,
-          "seasonal_naive_rmse_cwt": 14.58,
+          "gbm_rmse_cwt": 12.55,
+          "seasonal_naive_rmse_cwt": 14.6,
           "gbm_beats_baseline": true,
           "test_size": 139
         },
         "26w": {
-          "gbm_rmse_cwt": 10.15,
-          "seasonal_naive_rmse_cwt": 14.55,
+          "gbm_rmse_cwt": 10.2,
+          "seasonal_naive_rmse_cwt": 14.57,
           "gbm_beats_baseline": true,
           "test_size": 121
+        }
+      }
+    },
+    "pork_trim_42": {
+      "name": "42% Pork Trim",
+      "source_report": "LM_PK602",
+      "anchor_cwt": 42.78,
+      "anchor_lb": 0.4278,
+      "unit": "cwt",
+      "history_points": 1270,
+      "prior_day_cwt": 93.2,
+      "prior_day_lb": 0.932,
+      "range_52w_low_cwt": 35.52,
+      "range_52w_high_cwt": 93.2,
+      "range_52w_low_lb": 0.3552,
+      "range_52w_high_lb": 0.932,
+      "range_52w_points": 101,
+      "chart_hist_cwt": [
+        93.2,
+        93.2,
+        93.2,
+        93.2,
+        93.2,
+        42.78
+      ],
+      "chart_hist_lb": [
+        0.932,
+        0.932,
+        0.932,
+        0.932,
+        0.932,
+        0.4278
+      ],
+      "delta_day_cwt": -50.42,
+      "delta_day_pct": -54.1,
+      "model": "quantile_gbm_v1",
+      "horizons": {
+        "1w": {
+          "p10_cwt": 53.04,
+          "p50_cwt": 67.48,
+          "p90_cwt": 84.54,
+          "p10_lb": 0.5304,
+          "p50_lb": 0.6748,
+          "p90_lb": 0.8454
+        },
+        "4w": {
+          "p10_cwt": 44.62,
+          "p50_cwt": 46.07,
+          "p90_cwt": 61.47,
+          "p10_lb": 0.4462,
+          "p50_lb": 0.4607,
+          "p90_lb": 0.6147
+        },
+        "13w": {
+          "p10_cwt": 71.91,
+          "p50_cwt": 78.21,
+          "p90_cwt": 81.62,
+          "p10_lb": 0.7191,
+          "p50_lb": 0.7821,
+          "p90_lb": 0.8162
+        },
+        "26w": {
+          "p10_cwt": 78.06,
+          "p50_cwt": 128.44,
+          "p90_cwt": 137.57,
+          "p10_lb": 0.7806,
+          "p50_lb": 1.2844,
+          "p90_lb": 1.3757
+        }
+      },
+      "curve": [
+        {
+          "week": 0,
+          "p10_cwt": 43.42,
+          "p50_cwt": 75.29,
+          "p90_cwt": 93.5,
+          "p10_lb": 0.4342,
+          "p50_lb": 0.7529,
+          "p90_lb": 0.935
+        },
+        {
+          "week": 4,
+          "p10_cwt": 44.62,
+          "p50_cwt": 46.07,
+          "p90_cwt": 61.47,
+          "p10_lb": 0.4462,
+          "p50_lb": 0.4607,
+          "p90_lb": 0.6147
+        },
+        {
+          "week": 8,
+          "p10_cwt": 54.64,
+          "p50_cwt": 67.52,
+          "p90_cwt": 70.92,
+          "p10_lb": 0.5464,
+          "p50_lb": 0.6752,
+          "p90_lb": 0.7092
+        },
+        {
+          "week": 13,
+          "p10_cwt": 71.91,
+          "p50_cwt": 78.21,
+          "p90_cwt": 81.62,
+          "p10_lb": 0.7191,
+          "p50_lb": 0.7821,
+          "p90_lb": 0.8162
+        },
+        {
+          "week": 17,
+          "p10_cwt": 64.49,
+          "p50_cwt": 75.77,
+          "p90_cwt": 76.68,
+          "p10_lb": 0.6449,
+          "p50_lb": 0.7577,
+          "p90_lb": 0.7668
+        },
+        {
+          "week": 21,
+          "p10_cwt": 61.46,
+          "p50_cwt": 98.37,
+          "p90_cwt": 122.48,
+          "p10_lb": 0.6146,
+          "p50_lb": 0.9837,
+          "p90_lb": 1.2248
+        },
+        {
+          "week": 26,
+          "p10_cwt": 78.06,
+          "p50_cwt": 128.44,
+          "p90_cwt": 137.57,
+          "p10_lb": 0.7806,
+          "p50_lb": 1.2844,
+          "p90_lb": 1.3757
+        }
+      ],
+      "backtest": {
+        "1w": {
+          "gbm_rmse_cwt": 9.22,
+          "seasonal_naive_rmse_cwt": 19.52,
+          "gbm_beats_baseline": true,
+          "test_size": 154
+        },
+        "4w": {
+          "gbm_rmse_cwt": 14.35,
+          "seasonal_naive_rmse_cwt": 18.62,
+          "gbm_beats_baseline": true,
+          "test_size": 150
+        },
+        "13w": {
+          "gbm_rmse_cwt": 13.58,
+          "seasonal_naive_rmse_cwt": 18.57,
+          "gbm_beats_baseline": true,
+          "test_size": 138
+        },
+        "26w": {
+          "gbm_rmse_cwt": 9.89,
+          "seasonal_naive_rmse_cwt": 17.94,
+          "gbm_beats_baseline": true,
+          "test_size": 119
         }
       }
     },
     "pork_belly_13_17": {
       "name": "Pork Belly Derind 13-17#",
       "source_report": "LM_PK602",
-      "anchor_cwt": 80.62,
-      "anchor_lb": 0.8062,
+      "anchor_cwt": 86.65,
+      "anchor_lb": 0.8665,
       "unit": "cwt",
       "history_points": 1261,
       "prior_day_cwt": 153.29,
       "prior_day_lb": 1.5329,
-      "range_52w_low_cwt": 80.62,
+      "range_52w_low_cwt": 86.65,
       "range_52w_high_cwt": 241.54,
-      "range_52w_low_lb": 0.8062,
+      "range_52w_low_lb": 0.8665,
       "range_52w_high_lb": 2.4154,
-      "range_52w_points": 103,
+      "range_52w_points": 102,
       "chart_hist_cwt": [
         153.29,
         153.29,
         153.29,
         153.29,
         153.29,
-        80.62
+        86.65
       ],
       "chart_hist_lb": [
         1.5329,
@@ -449,33 +771,33 @@
         1.5329,
         1.5329,
         1.5329,
-        0.8062
+        0.8665
       ],
-      "delta_day_cwt": -72.67,
-      "delta_day_pct": -47.41,
+      "delta_day_cwt": -66.64,
+      "delta_day_pct": -43.47,
       "model": "quantile_gbm_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 150.87,
-          "p50_cwt": 154.29,
+          "p10_cwt": 150.41,
+          "p50_cwt": 154.13,
           "p90_cwt": 172.84,
-          "p10_lb": 1.5087,
-          "p50_lb": 1.5429,
+          "p10_lb": 1.5041,
+          "p50_lb": 1.5413,
           "p90_lb": 1.7284
         },
         "13w": {
-          "p10_cwt": 167.57,
+          "p10_cwt": 168.8,
           "p50_cwt": 180.94,
           "p90_cwt": 185.49,
-          "p10_lb": 1.6757,
+          "p10_lb": 1.688,
           "p50_lb": 1.8094,
           "p90_lb": 1.8549
         },
         "26w": {
-          "p10_cwt": 168.08,
+          "p10_cwt": 168.35,
           "p50_cwt": 183.7,
           "p90_cwt": 230.19,
-          "p10_lb": 1.6808,
+          "p10_lb": 1.6835,
           "p50_lb": 1.837,
           "p90_lb": 2.3019
         }
@@ -483,72 +805,72 @@
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 90.87,
-          "p50_cwt": 154.57,
+          "p10_cwt": 97.67,
+          "p50_cwt": 154.68,
           "p90_cwt": 176.89,
-          "p10_lb": 0.9087,
-          "p50_lb": 1.5457,
+          "p10_lb": 0.9767,
+          "p50_lb": 1.5468,
           "p90_lb": 1.7689
         },
         {
           "week": 13,
-          "p10_cwt": 167.57,
+          "p10_cwt": 168.8,
           "p50_cwt": 180.94,
           "p90_cwt": 185.49,
-          "p10_lb": 1.6757,
+          "p10_lb": 1.688,
           "p50_lb": 1.8094,
           "p90_lb": 1.8549
         },
         {
           "week": 17,
-          "p10_cwt": 169.89,
-          "p50_cwt": 181.27,
+          "p10_cwt": 168.6,
+          "p50_cwt": 183.28,
           "p90_cwt": 202.11,
-          "p10_lb": 1.6989,
-          "p50_lb": 1.8127,
+          "p10_lb": 1.686,
+          "p50_lb": 1.8328,
           "p90_lb": 2.0211
         },
         {
           "week": 21,
-          "p10_cwt": 184.08,
+          "p10_cwt": 183.67,
           "p50_cwt": 215.35,
           "p90_cwt": 218.62,
-          "p10_lb": 1.8408,
+          "p10_lb": 1.8367,
           "p50_lb": 2.1535,
           "p90_lb": 2.1862
         },
         {
           "week": 26,
-          "p10_cwt": 168.08,
+          "p10_cwt": 168.35,
           "p50_cwt": 183.7,
           "p90_cwt": 230.19,
-          "p10_lb": 1.6808,
+          "p10_lb": 1.6835,
           "p50_lb": 1.837,
           "p90_lb": 2.3019
         }
       ],
       "backtest": {
         "1w": {
-          "gbm_rmse_cwt": 22.02,
-          "seasonal_naive_rmse_cwt": 30.17,
+          "gbm_rmse_cwt": 21.88,
+          "seasonal_naive_rmse_cwt": 30.07,
           "gbm_beats_baseline": true,
           "test_size": 156
         },
         "4w": {
-          "gbm_rmse_cwt": 29.21,
-          "seasonal_naive_rmse_cwt": 29.15,
+          "gbm_rmse_cwt": 29.1,
+          "seasonal_naive_rmse_cwt": 29.04,
           "gbm_beats_baseline": false,
           "test_size": 151
         },
         "13w": {
-          "gbm_rmse_cwt": 21.55,
-          "seasonal_naive_rmse_cwt": 27.79,
+          "gbm_rmse_cwt": 21.36,
+          "seasonal_naive_rmse_cwt": 27.66,
           "gbm_beats_baseline": true,
           "test_size": 139
         },
         "26w": {
-          "gbm_rmse_cwt": 25.06,
-          "seasonal_naive_rmse_cwt": 28.09,
+          "gbm_rmse_cwt": 24.93,
+          "seasonal_naive_rmse_cwt": 27.95,
           "gbm_beats_baseline": true,
           "test_size": 121
         }
@@ -557,24 +879,24 @@
     "pork_loin": {
       "name": "Pork Loin Primal",
       "source_report": "LM_PK602",
-      "anchor_cwt": 63.82,
-      "anchor_lb": 0.6382,
+      "anchor_cwt": 66.61,
+      "anchor_lb": 0.6661,
       "unit": "cwt",
       "history_points": 1281,
       "prior_day_cwt": 92.52,
       "prior_day_lb": 0.9252,
-      "range_52w_low_cwt": 63.82,
+      "range_52w_low_cwt": 66.61,
       "range_52w_high_cwt": 96.69,
-      "range_52w_low_lb": 0.6382,
+      "range_52w_low_lb": 0.6661,
       "range_52w_high_lb": 0.9669,
-      "range_52w_points": 103,
+      "range_52w_points": 102,
       "chart_hist_cwt": [
         92.52,
         92.52,
         92.52,
         92.52,
         92.52,
-        63.82
+        66.61
       ],
       "chart_hist_lb": [
         0.9252,
@@ -582,132 +904,132 @@
         0.9252,
         0.9252,
         0.9252,
-        0.6382
+        0.6661
       ],
-      "delta_day_cwt": -28.7,
-      "delta_day_pct": -31.02,
+      "delta_day_cwt": -25.91,
+      "delta_day_pct": -28.0,
       "model": "quantile_gbm_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 77.17,
-          "p50_cwt": 89.11,
+          "p10_cwt": 79.66,
+          "p50_cwt": 89.13,
           "p90_cwt": 92.19,
-          "p10_lb": 0.7717,
-          "p50_lb": 0.8911,
+          "p10_lb": 0.7966,
+          "p50_lb": 0.8913,
           "p90_lb": 0.9219
         },
         "4w": {
-          "p10_cwt": 84.35,
-          "p50_cwt": 87.0,
+          "p10_cwt": 84.24,
+          "p50_cwt": 87.21,
           "p90_cwt": 89.38,
-          "p10_lb": 0.8435,
-          "p50_lb": 0.87,
+          "p10_lb": 0.8424,
+          "p50_lb": 0.8721,
           "p90_lb": 0.8938
         },
         "13w": {
-          "p10_cwt": 86.97,
+          "p10_cwt": 86.65,
           "p50_cwt": 90.18,
           "p90_cwt": 94.13,
-          "p10_lb": 0.8697,
+          "p10_lb": 0.8665,
           "p50_lb": 0.9018,
           "p90_lb": 0.9413
         },
         "26w": {
-          "p10_cwt": 94.82,
+          "p10_cwt": 94.21,
           "p50_cwt": 97.52,
-          "p90_cwt": 99.84,
-          "p10_lb": 0.9482,
+          "p90_cwt": 99.2,
+          "p10_lb": 0.9421,
           "p50_lb": 0.9752,
-          "p90_lb": 0.9984
+          "p90_lb": 0.992
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 65.34,
-          "p50_cwt": 88.36,
+          "p10_cwt": 69.1,
+          "p50_cwt": 88.5,
           "p90_cwt": 89.97,
-          "p10_lb": 0.6534,
-          "p50_lb": 0.8836,
+          "p10_lb": 0.691,
+          "p50_lb": 0.885,
           "p90_lb": 0.8997
         },
         {
           "week": 4,
-          "p10_cwt": 84.35,
-          "p50_cwt": 87.0,
+          "p10_cwt": 84.24,
+          "p50_cwt": 87.21,
           "p90_cwt": 89.38,
-          "p10_lb": 0.8435,
-          "p50_lb": 0.87,
+          "p10_lb": 0.8424,
+          "p50_lb": 0.8721,
           "p90_lb": 0.8938
         },
         {
           "week": 8,
-          "p10_cwt": 85.56,
-          "p50_cwt": 89.35,
+          "p10_cwt": 84.95,
+          "p50_cwt": 89.36,
           "p90_cwt": 94.06,
-          "p10_lb": 0.8556,
-          "p50_lb": 0.8935,
+          "p10_lb": 0.8495,
+          "p50_lb": 0.8936,
           "p90_lb": 0.9406
         },
         {
           "week": 13,
-          "p10_cwt": 86.97,
+          "p10_cwt": 86.65,
           "p50_cwt": 90.18,
           "p90_cwt": 94.13,
-          "p10_lb": 0.8697,
+          "p10_lb": 0.8665,
           "p50_lb": 0.9018,
           "p90_lb": 0.9413
         },
         {
           "week": 17,
-          "p10_cwt": 87.72,
-          "p50_cwt": 89.46,
+          "p10_cwt": 88.3,
+          "p50_cwt": 89.9,
           "p90_cwt": 96.28,
-          "p10_lb": 0.8772,
-          "p50_lb": 0.8946,
+          "p10_lb": 0.883,
+          "p50_lb": 0.899,
           "p90_lb": 0.9628
         },
         {
           "week": 21,
           "p10_cwt": 93.69,
-          "p50_cwt": 95.12,
+          "p50_cwt": 94.96,
           "p90_cwt": 98.41,
           "p10_lb": 0.9369,
-          "p50_lb": 0.9512,
+          "p50_lb": 0.9496,
           "p90_lb": 0.9841
         },
         {
           "week": 26,
-          "p10_cwt": 94.82,
+          "p10_cwt": 94.21,
           "p50_cwt": 97.52,
-          "p90_cwt": 99.84,
-          "p10_lb": 0.9482,
+          "p90_cwt": 99.2,
+          "p10_lb": 0.9421,
           "p50_lb": 0.9752,
-          "p90_lb": 0.9984
+          "p90_lb": 0.992
         }
       ],
       "backtest": {
         "1w": {
-          "gbm_rmse_cwt": 3.55,
-          "seasonal_naive_rmse_cwt": 8.75,
+          "gbm_rmse_cwt": 3.4,
+          "seasonal_naive_rmse_cwt": 8.71,
           "gbm_beats_baseline": true,
           "test_size": 157
         },
         "4w": {
-          "gbm_rmse_cwt": 5.05,
-          "seasonal_naive_rmse_cwt": 8.87,
+          "gbm_rmse_cwt": 4.95,
+          "seasonal_naive_rmse_cwt": 8.83,
           "gbm_beats_baseline": true,
           "test_size": 152
         },
         "13w": {
-          "gbm_rmse_cwt": 5.47,
-          "seasonal_naive_rmse_cwt": 9.2,
+          "gbm_rmse_cwt": 5.36,
+          "seasonal_naive_rmse_cwt": 9.17,
           "gbm_beats_baseline": true,
           "test_size": 140
         },
         "26w": {
-          "gbm_rmse_cwt": 5.88,
-          "seasonal_naive_rmse_cwt": 9.21,
+          "gbm_rmse_cwt": 5.75,
+          "seasonal_naive_rmse_cwt": 9.17,
           "gbm_beats_baseline": true,
           "test_size": 122
         }
@@ -716,15 +1038,15 @@
     "pork_ham_insides": {
       "name": "Pork Ham Insides",
       "source_report": "LM_PK602",
-      "anchor_cwt": 121.08,
-      "anchor_lb": 1.2108,
+      "anchor_cwt": 125.16,
+      "anchor_lb": 1.2516,
       "unit": "cwt",
       "history_points": 6,
       "prior_day_cwt": 142.25,
       "prior_day_lb": 1.4225,
-      "range_52w_low_cwt": 121.08,
+      "range_52w_low_cwt": 125.16,
       "range_52w_high_cwt": 145.4,
-      "range_52w_low_lb": 1.2108,
+      "range_52w_low_lb": 1.2516,
       "range_52w_high_lb": 1.454,
       "range_52w_points": 6,
       "chart_hist_cwt": [
@@ -733,7 +1055,7 @@
         142.25,
         142.25,
         142.25,
-        121.08
+        125.16
       ],
       "chart_hist_lb": [
         1.4225,
@@ -741,108 +1063,108 @@
         1.4225,
         1.4225,
         1.4225,
-        1.2108
+        1.2516
       ],
-      "delta_day_cwt": -21.17,
-      "delta_day_pct": -14.88,
+      "delta_day_cwt": -17.09,
+      "delta_day_pct": -12.01,
       "model": "parametric_seasonal_drift_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 118.13,
-          "p50_cwt": 121.9,
-          "p90_cwt": 125.68,
-          "p10_lb": 1.1813,
-          "p50_lb": 1.219,
-          "p90_lb": 1.2568
+          "p10_cwt": 122.13,
+          "p50_cwt": 126.03,
+          "p90_cwt": 129.93,
+          "p10_lb": 1.2213,
+          "p50_lb": 1.2603,
+          "p90_lb": 1.2993
         },
         "4w": {
-          "p10_cwt": 117.26,
-          "p50_cwt": 124.99,
-          "p90_cwt": 132.73,
-          "p10_lb": 1.1726,
-          "p50_lb": 1.2499,
-          "p90_lb": 1.3273
+          "p10_cwt": 121.26,
+          "p50_cwt": 129.26,
+          "p90_cwt": 137.26,
+          "p10_lb": 1.2126,
+          "p50_lb": 1.2926,
+          "p90_lb": 1.3726
         },
         "13w": {
-          "p10_cwt": 120.96,
-          "p50_cwt": 136.15,
-          "p90_cwt": 151.35,
-          "p10_lb": 1.2096,
-          "p50_lb": 1.3615,
-          "p90_lb": 1.5135
+          "p10_cwt": 125.06,
+          "p50_cwt": 140.77,
+          "p90_cwt": 156.48,
+          "p10_lb": 1.2506,
+          "p50_lb": 1.4077,
+          "p90_lb": 1.5648
         },
         "26w": {
-          "p10_cwt": 117.47,
-          "p50_cwt": 139.48,
-          "p90_cwt": 161.49,
-          "p10_lb": 1.1747,
-          "p50_lb": 1.3948,
-          "p90_lb": 1.6149
+          "p10_cwt": 121.23,
+          "p50_cwt": 143.95,
+          "p90_cwt": 166.67,
+          "p10_lb": 1.2123,
+          "p50_lb": 1.4395,
+          "p90_lb": 1.6667
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 119.66,
-          "p50_cwt": 121.08,
-          "p90_cwt": 122.5,
-          "p10_lb": 1.1966,
-          "p50_lb": 1.2108,
-          "p90_lb": 1.225
+          "p10_cwt": 123.7,
+          "p50_cwt": 125.16,
+          "p90_cwt": 126.62,
+          "p10_lb": 1.237,
+          "p50_lb": 1.2516,
+          "p90_lb": 1.2662
         },
         {
           "week": 4,
-          "p10_cwt": 117.26,
-          "p50_cwt": 124.99,
-          "p90_cwt": 132.73,
-          "p10_lb": 1.1726,
-          "p50_lb": 1.2499,
-          "p90_lb": 1.3273
+          "p10_cwt": 121.26,
+          "p50_cwt": 129.26,
+          "p90_cwt": 137.26,
+          "p10_lb": 1.2126,
+          "p50_lb": 1.2926,
+          "p90_lb": 1.3726
         },
         {
           "week": 8,
-          "p10_cwt": 118.63,
-          "p50_cwt": 130.01,
-          "p90_cwt": 141.39,
-          "p10_lb": 1.1863,
-          "p50_lb": 1.3001,
-          "p90_lb": 1.4139
+          "p10_cwt": 122.69,
+          "p50_cwt": 134.46,
+          "p90_cwt": 146.23,
+          "p10_lb": 1.2269,
+          "p50_lb": 1.3446,
+          "p90_lb": 1.4623
         },
         {
           "week": 13,
-          "p10_cwt": 120.96,
-          "p50_cwt": 136.15,
-          "p90_cwt": 151.35,
-          "p10_lb": 1.2096,
-          "p50_lb": 1.3615,
-          "p90_lb": 1.5135
+          "p10_cwt": 125.06,
+          "p50_cwt": 140.77,
+          "p90_cwt": 156.48,
+          "p10_lb": 1.2506,
+          "p50_lb": 1.4077,
+          "p90_lb": 1.5648
         },
         {
           "week": 17,
-          "p10_cwt": 121.83,
-          "p50_cwt": 139.65,
-          "p90_cwt": 157.48,
-          "p10_lb": 1.2183,
-          "p50_lb": 1.3965,
-          "p90_lb": 1.5748
+          "p10_cwt": 125.9,
+          "p50_cwt": 144.32,
+          "p90_cwt": 162.74,
+          "p10_lb": 1.259,
+          "p50_lb": 1.4432,
+          "p90_lb": 1.6274
         },
         {
           "week": 21,
-          "p10_cwt": 121.05,
-          "p50_cwt": 141.05,
-          "p90_cwt": 161.06,
-          "p10_lb": 1.2105,
-          "p50_lb": 1.4105,
-          "p90_lb": 1.6106
+          "p10_cwt": 125.02,
+          "p50_cwt": 145.68,
+          "p90_cwt": 166.35,
+          "p10_lb": 1.2502,
+          "p50_lb": 1.4568,
+          "p90_lb": 1.6635
         },
         {
           "week": 26,
-          "p10_cwt": 117.47,
-          "p50_cwt": 139.48,
-          "p90_cwt": 161.49,
-          "p10_lb": 1.1747,
-          "p50_lb": 1.3948,
-          "p90_lb": 1.6149
+          "p10_cwt": 121.23,
+          "p50_cwt": 143.95,
+          "p90_cwt": 166.67,
+          "p10_lb": 1.2123,
+          "p50_lb": 1.4395,
+          "p90_lb": 1.6667
         }
       ],
       "priors": {
@@ -855,15 +1177,15 @@
     "pork_ham_knuckles": {
       "name": "Pork Ham Knuckles",
       "source_report": "LM_PK602",
-      "anchor_cwt": 115.17,
-      "anchor_lb": 1.1517,
+      "anchor_cwt": 120.72,
+      "anchor_lb": 1.2072,
       "unit": "cwt",
       "history_points": 6,
       "prior_day_cwt": 151.55,
       "prior_day_lb": 1.5155,
-      "range_52w_low_cwt": 115.17,
+      "range_52w_low_cwt": 120.72,
       "range_52w_high_cwt": 162.07,
-      "range_52w_low_lb": 1.1517,
+      "range_52w_low_lb": 1.2072,
       "range_52w_high_lb": 1.6207,
       "range_52w_points": 6,
       "chart_hist_cwt": [
@@ -872,7 +1194,7 @@
         151.55,
         151.55,
         151.55,
-        115.17
+        120.72
       ],
       "chart_hist_lb": [
         1.5155,
@@ -880,108 +1202,108 @@
         1.5155,
         1.5155,
         1.5155,
-        1.1517
+        1.2072
       ],
-      "delta_day_cwt": -36.38,
-      "delta_day_pct": -24.01,
+      "delta_day_cwt": -30.83,
+      "delta_day_pct": -20.34,
       "model": "parametric_seasonal_drift_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 112.36,
-          "p50_cwt": 115.95,
-          "p90_cwt": 119.54,
-          "p10_lb": 1.1236,
-          "p50_lb": 1.1595,
-          "p90_lb": 1.1954
+          "p10_cwt": 117.79,
+          "p50_cwt": 121.56,
+          "p90_cwt": 125.32,
+          "p10_lb": 1.1779,
+          "p50_lb": 1.2156,
+          "p90_lb": 1.2532
         },
         "4w": {
-          "p10_cwt": 111.53,
-          "p50_cwt": 118.89,
-          "p90_cwt": 126.25,
-          "p10_lb": 1.1153,
-          "p50_lb": 1.1889,
-          "p90_lb": 1.2625
+          "p10_cwt": 116.96,
+          "p50_cwt": 124.67,
+          "p90_cwt": 132.39,
+          "p10_lb": 1.1696,
+          "p50_lb": 1.2467,
+          "p90_lb": 1.3239
         },
         "13w": {
-          "p10_cwt": 115.05,
-          "p50_cwt": 129.5,
-          "p90_cwt": 143.96,
-          "p10_lb": 1.1505,
-          "p50_lb": 1.295,
-          "p90_lb": 1.4396
+          "p10_cwt": 120.62,
+          "p50_cwt": 135.78,
+          "p90_cwt": 150.93,
+          "p10_lb": 1.2062,
+          "p50_lb": 1.3578,
+          "p90_lb": 1.5093
         },
         "26w": {
-          "p10_cwt": 111.73,
-          "p50_cwt": 132.67,
-          "p90_cwt": 153.61,
-          "p10_lb": 1.1173,
-          "p50_lb": 1.3267,
-          "p90_lb": 1.5361
+          "p10_cwt": 116.93,
+          "p50_cwt": 138.84,
+          "p90_cwt": 160.76,
+          "p10_lb": 1.1693,
+          "p50_lb": 1.3884,
+          "p90_lb": 1.6076
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 113.82,
-          "p50_cwt": 115.17,
-          "p90_cwt": 116.52,
-          "p10_lb": 1.1382,
-          "p50_lb": 1.1517,
-          "p90_lb": 1.1652
+          "p10_cwt": 119.31,
+          "p50_cwt": 120.72,
+          "p90_cwt": 122.13,
+          "p10_lb": 1.1931,
+          "p50_lb": 1.2072,
+          "p90_lb": 1.2213
         },
         {
           "week": 4,
-          "p10_cwt": 111.53,
-          "p50_cwt": 118.89,
-          "p90_cwt": 126.25,
-          "p10_lb": 1.1153,
-          "p50_lb": 1.1889,
-          "p90_lb": 1.2625
+          "p10_cwt": 116.96,
+          "p50_cwt": 124.67,
+          "p90_cwt": 132.39,
+          "p10_lb": 1.1696,
+          "p50_lb": 1.2467,
+          "p90_lb": 1.3239
         },
         {
           "week": 8,
-          "p10_cwt": 112.84,
-          "p50_cwt": 123.66,
-          "p90_cwt": 134.49,
-          "p10_lb": 1.1284,
-          "p50_lb": 1.2366,
-          "p90_lb": 1.3449
+          "p10_cwt": 118.33,
+          "p50_cwt": 129.69,
+          "p90_cwt": 141.04,
+          "p10_lb": 1.1833,
+          "p50_lb": 1.2969,
+          "p90_lb": 1.4104
         },
         {
           "week": 13,
-          "p10_cwt": 115.05,
-          "p50_cwt": 129.5,
-          "p90_cwt": 143.96,
-          "p10_lb": 1.1505,
-          "p50_lb": 1.295,
-          "p90_lb": 1.4396
+          "p10_cwt": 120.62,
+          "p50_cwt": 135.78,
+          "p90_cwt": 150.93,
+          "p10_lb": 1.2062,
+          "p50_lb": 1.3578,
+          "p90_lb": 1.5093
         },
         {
           "week": 17,
-          "p10_cwt": 115.88,
-          "p50_cwt": 132.84,
-          "p90_cwt": 149.79,
-          "p10_lb": 1.1588,
-          "p50_lb": 1.3284,
-          "p90_lb": 1.4979
+          "p10_cwt": 121.43,
+          "p50_cwt": 139.2,
+          "p90_cwt": 156.96,
+          "p10_lb": 1.2143,
+          "p50_lb": 1.392,
+          "p90_lb": 1.5696
         },
         {
           "week": 21,
-          "p10_cwt": 115.14,
-          "p50_cwt": 134.17,
-          "p90_cwt": 153.2,
-          "p10_lb": 1.1514,
-          "p50_lb": 1.3417,
-          "p90_lb": 1.532
+          "p10_cwt": 120.58,
+          "p50_cwt": 140.51,
+          "p90_cwt": 160.45,
+          "p10_lb": 1.2058,
+          "p50_lb": 1.4051,
+          "p90_lb": 1.6045
         },
         {
           "week": 26,
-          "p10_cwt": 111.73,
-          "p50_cwt": 132.67,
-          "p90_cwt": 153.61,
-          "p10_lb": 1.1173,
-          "p50_lb": 1.3267,
-          "p90_lb": 1.5361
+          "p10_cwt": 116.93,
+          "p50_cwt": 138.84,
+          "p90_cwt": 160.76,
+          "p10_lb": 1.1693,
+          "p50_lb": 1.3884,
+          "p90_lb": 1.6076
         }
       ],
       "priors": {
@@ -994,15 +1316,15 @@
     "pork_ham_outsides": {
       "name": "Pork Ham Outsides",
       "source_report": "LM_PK602",
-      "anchor_cwt": 124.35,
-      "anchor_lb": 1.2435,
+      "anchor_cwt": 125.38,
+      "anchor_lb": 1.2538,
       "unit": "cwt",
       "history_points": 5,
       "prior_day_cwt": 129.11,
       "prior_day_lb": 1.2911,
-      "range_52w_low_cwt": 124.35,
+      "range_52w_low_cwt": 125.38,
       "range_52w_high_cwt": 152.06,
-      "range_52w_low_lb": 1.2435,
+      "range_52w_low_lb": 1.2538,
       "range_52w_high_lb": 1.5206,
       "range_52w_points": 5,
       "chart_hist_cwt": [
@@ -1011,7 +1333,7 @@
         129.11,
         129.11,
         129.11,
-        124.35
+        125.38
       ],
       "chart_hist_lb": [
         1.2911,
@@ -1019,108 +1341,108 @@
         1.2911,
         1.2911,
         1.2911,
-        1.2435
+        1.2538
       ],
-      "delta_day_cwt": -4.76,
-      "delta_day_pct": -3.69,
+      "delta_day_cwt": -3.73,
+      "delta_day_pct": -2.89,
       "model": "parametric_seasonal_drift_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 121.32,
-          "p50_cwt": 125.19,
-          "p90_cwt": 129.07,
-          "p10_lb": 1.2132,
-          "p50_lb": 1.2519,
-          "p90_lb": 1.2907
+          "p10_cwt": 122.34,
+          "p50_cwt": 126.25,
+          "p90_cwt": 130.16,
+          "p10_lb": 1.2234,
+          "p50_lb": 1.2625,
+          "p90_lb": 1.3016
         },
         "4w": {
-          "p10_cwt": 120.42,
-          "p50_cwt": 128.37,
-          "p90_cwt": 136.32,
-          "p10_lb": 1.2042,
-          "p50_lb": 1.2837,
-          "p90_lb": 1.3632
+          "p10_cwt": 121.47,
+          "p50_cwt": 129.49,
+          "p90_cwt": 137.5,
+          "p10_lb": 1.2147,
+          "p50_lb": 1.2949,
+          "p90_lb": 1.375
         },
         "13w": {
-          "p10_cwt": 124.22,
-          "p50_cwt": 139.83,
-          "p90_cwt": 155.43,
-          "p10_lb": 1.2422,
-          "p50_lb": 1.3983,
-          "p90_lb": 1.5543
+          "p10_cwt": 125.28,
+          "p50_cwt": 141.02,
+          "p90_cwt": 156.75,
+          "p10_lb": 1.2528,
+          "p50_lb": 1.4102,
+          "p90_lb": 1.5675
         },
         "26w": {
-          "p10_cwt": 120.64,
-          "p50_cwt": 143.25,
-          "p90_cwt": 165.86,
-          "p10_lb": 1.2064,
-          "p50_lb": 1.4325,
-          "p90_lb": 1.6586
+          "p10_cwt": 121.44,
+          "p50_cwt": 144.2,
+          "p90_cwt": 166.96,
+          "p10_lb": 1.2144,
+          "p50_lb": 1.442,
+          "p90_lb": 1.6696
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 122.9,
-          "p50_cwt": 124.35,
-          "p90_cwt": 125.8,
-          "p10_lb": 1.229,
-          "p50_lb": 1.2435,
-          "p90_lb": 1.258
+          "p10_cwt": 123.91,
+          "p50_cwt": 125.38,
+          "p90_cwt": 126.85,
+          "p10_lb": 1.2391,
+          "p50_lb": 1.2538,
+          "p90_lb": 1.2685
         },
         {
           "week": 4,
-          "p10_cwt": 120.42,
-          "p50_cwt": 128.37,
-          "p90_cwt": 136.32,
-          "p10_lb": 1.2042,
-          "p50_lb": 1.2837,
-          "p90_lb": 1.3632
+          "p10_cwt": 121.47,
+          "p50_cwt": 129.49,
+          "p90_cwt": 137.5,
+          "p10_lb": 1.2147,
+          "p50_lb": 1.2949,
+          "p90_lb": 1.375
         },
         {
           "week": 8,
-          "p10_cwt": 121.83,
-          "p50_cwt": 133.52,
-          "p90_cwt": 145.21,
-          "p10_lb": 1.2183,
-          "p50_lb": 1.3352,
-          "p90_lb": 1.4521
+          "p10_cwt": 122.9,
+          "p50_cwt": 134.7,
+          "p90_cwt": 146.49,
+          "p10_lb": 1.229,
+          "p50_lb": 1.347,
+          "p90_lb": 1.4649
         },
         {
           "week": 13,
-          "p10_cwt": 124.22,
-          "p50_cwt": 139.83,
-          "p90_cwt": 155.43,
-          "p10_lb": 1.2422,
-          "p50_lb": 1.3983,
-          "p90_lb": 1.5543
+          "p10_cwt": 125.28,
+          "p50_cwt": 141.02,
+          "p90_cwt": 156.75,
+          "p10_lb": 1.2528,
+          "p50_lb": 1.4102,
+          "p90_lb": 1.5675
         },
         {
           "week": 17,
-          "p10_cwt": 125.12,
-          "p50_cwt": 143.42,
-          "p90_cwt": 161.73,
-          "p10_lb": 1.2512,
-          "p50_lb": 1.4342,
-          "p90_lb": 1.6173
+          "p10_cwt": 126.12,
+          "p50_cwt": 144.57,
+          "p90_cwt": 163.02,
+          "p10_lb": 1.2612,
+          "p50_lb": 1.4457,
+          "p90_lb": 1.6302
         },
         {
           "week": 21,
-          "p10_cwt": 124.32,
-          "p50_cwt": 144.86,
-          "p90_cwt": 165.41,
-          "p10_lb": 1.2432,
-          "p50_lb": 1.4486,
-          "p90_lb": 1.6541
+          "p10_cwt": 125.24,
+          "p50_cwt": 145.94,
+          "p90_cwt": 166.64,
+          "p10_lb": 1.2524,
+          "p50_lb": 1.4594,
+          "p90_lb": 1.6664
         },
         {
           "week": 26,
-          "p10_cwt": 120.64,
-          "p50_cwt": 143.25,
-          "p90_cwt": 165.86,
-          "p10_lb": 1.2064,
-          "p50_lb": 1.4325,
-          "p90_lb": 1.6586
+          "p10_cwt": 121.44,
+          "p50_cwt": 144.2,
+          "p90_cwt": 166.96,
+          "p10_lb": 1.2144,
+          "p50_lb": 1.442,
+          "p90_lb": 1.6696
         }
       ],
       "priors": {
@@ -1133,15 +1455,15 @@
     "chix_breast_bs": {
       "name": "Chicken Breast B/S",
       "source_report": "AMS_3646",
-      "anchor_cwt": 115.91,
-      "anchor_lb": 1.1591,
+      "anchor_cwt": 114.76,
+      "anchor_lb": 1.1476,
       "unit": "cent_lb",
       "history_points": 6,
       "prior_day_cwt": 134.55,
       "prior_day_lb": 1.3455,
-      "range_52w_low_cwt": 115.91,
+      "range_52w_low_cwt": 114.76,
       "range_52w_high_cwt": 167.7,
-      "range_52w_low_lb": 1.1591,
+      "range_52w_low_lb": 1.1476,
       "range_52w_high_lb": 1.677,
       "range_52w_points": 6,
       "chart_hist_cwt": [
@@ -1150,7 +1472,7 @@
         134.55,
         134.55,
         134.55,
-        115.91
+        114.76
       ],
       "chart_hist_lb": [
         1.3455,
@@ -1158,108 +1480,108 @@
         1.3455,
         1.3455,
         1.3455,
-        1.1591
+        1.1476
       ],
-      "delta_day_cwt": -18.64,
-      "delta_day_pct": -13.85,
+      "delta_day_cwt": -19.79,
+      "delta_day_pct": -14.71,
       "model": "parametric_seasonal_drift_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 109.1,
-          "p50_cwt": 115.54,
-          "p90_cwt": 121.97,
-          "p10_lb": 1.091,
-          "p50_lb": 1.1554,
-          "p90_lb": 1.2197
+          "p10_cwt": 108.05,
+          "p50_cwt": 114.43,
+          "p90_cwt": 120.81,
+          "p10_lb": 1.0805,
+          "p50_lb": 1.1443,
+          "p90_lb": 1.2081
         },
         "4w": {
-          "p10_cwt": 103.23,
-          "p50_cwt": 116.18,
-          "p90_cwt": 129.12,
-          "p10_lb": 1.0323,
-          "p50_lb": 1.1618,
-          "p90_lb": 1.2912
+          "p10_cwt": 102.35,
+          "p50_cwt": 115.19,
+          "p90_cwt": 128.02,
+          "p10_lb": 1.0235,
+          "p50_lb": 1.1519,
+          "p90_lb": 1.2802
         },
         "13w": {
-          "p10_cwt": 105.32,
-          "p50_cwt": 131.79,
-          "p90_cwt": 158.27,
-          "p10_lb": 1.0532,
-          "p50_lb": 1.3179,
-          "p90_lb": 1.5827
+          "p10_cwt": 104.62,
+          "p50_cwt": 130.92,
+          "p90_cwt": 157.22,
+          "p10_lb": 1.0462,
+          "p50_lb": 1.3092,
+          "p90_lb": 1.5722
         },
         "26w": {
-          "p10_cwt": 113.37,
-          "p50_cwt": 158.36,
-          "p90_cwt": 203.35,
-          "p10_lb": 1.1337,
-          "p50_lb": 1.5836,
-          "p90_lb": 2.0335
+          "p10_cwt": 112.39,
+          "p50_cwt": 156.99,
+          "p90_cwt": 201.59,
+          "p10_lb": 1.1239,
+          "p50_lb": 1.5699,
+          "p90_lb": 2.0159
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 113.47,
-          "p50_cwt": 115.91,
-          "p90_cwt": 118.35,
-          "p10_lb": 1.1347,
-          "p50_lb": 1.1591,
-          "p90_lb": 1.1835
+          "p10_cwt": 112.34,
+          "p50_cwt": 114.76,
+          "p90_cwt": 117.18,
+          "p10_lb": 1.1234,
+          "p50_lb": 1.1476,
+          "p90_lb": 1.1718
         },
         {
           "week": 4,
-          "p10_cwt": 103.23,
-          "p50_cwt": 116.18,
-          "p90_cwt": 129.12,
-          "p10_lb": 1.0323,
-          "p50_lb": 1.1618,
-          "p90_lb": 1.2912
+          "p10_cwt": 102.35,
+          "p50_cwt": 115.19,
+          "p90_cwt": 128.02,
+          "p10_lb": 1.0235,
+          "p50_lb": 1.1519,
+          "p90_lb": 1.2802
         },
         {
           "week": 8,
-          "p10_cwt": 101.91,
-          "p50_cwt": 120.98,
-          "p90_cwt": 140.04,
-          "p10_lb": 1.0191,
-          "p50_lb": 1.2098,
-          "p90_lb": 1.4004
+          "p10_cwt": 101.17,
+          "p50_cwt": 120.1,
+          "p90_cwt": 139.02,
+          "p10_lb": 1.0117,
+          "p50_lb": 1.201,
+          "p90_lb": 1.3902
         },
         {
           "week": 13,
-          "p10_cwt": 105.32,
-          "p50_cwt": 131.79,
-          "p90_cwt": 158.27,
-          "p10_lb": 1.0532,
-          "p50_lb": 1.3179,
-          "p90_lb": 1.5827
+          "p10_cwt": 104.62,
+          "p50_cwt": 130.92,
+          "p90_cwt": 157.22,
+          "p10_lb": 1.0462,
+          "p50_lb": 1.3092,
+          "p90_lb": 1.5722
         },
         {
           "week": 17,
-          "p10_cwt": 109.4,
-          "p50_cwt": 142.03,
-          "p90_cwt": 174.65,
-          "p10_lb": 1.094,
-          "p50_lb": 1.4203,
-          "p90_lb": 1.7465
+          "p10_cwt": 108.66,
+          "p50_cwt": 141.06,
+          "p90_cwt": 173.47,
+          "p10_lb": 1.0866,
+          "p50_lb": 1.4106,
+          "p90_lb": 1.7347
         },
         {
           "week": 21,
-          "p10_cwt": 112.63,
-          "p50_cwt": 151.25,
-          "p90_cwt": 189.87,
-          "p10_lb": 1.1263,
-          "p50_lb": 1.5125,
-          "p90_lb": 1.8987
+          "p10_cwt": 111.8,
+          "p50_cwt": 150.13,
+          "p90_cwt": 188.46,
+          "p10_lb": 1.118,
+          "p50_lb": 1.5013,
+          "p90_lb": 1.8846
         },
         {
           "week": 26,
-          "p10_cwt": 113.37,
-          "p50_cwt": 158.36,
-          "p90_cwt": 203.35,
-          "p10_lb": 1.1337,
-          "p50_lb": 1.5836,
-          "p90_lb": 2.0335
+          "p10_cwt": 112.39,
+          "p50_cwt": 156.99,
+          "p90_cwt": 201.59,
+          "p10_lb": 1.1239,
+          "p50_lb": 1.5699,
+          "p90_lb": 2.0159
         }
       ],
       "priors": {
@@ -1272,15 +1594,15 @@
     "chix_thigh_bs": {
       "name": "Chicken Thighs B/S",
       "source_report": "AMS_3646",
-      "anchor_cwt": 157.0,
-      "anchor_lb": 1.57,
+      "anchor_cwt": 159.79,
+      "anchor_lb": 1.5979,
       "unit": "cent_lb",
       "history_points": 6,
       "prior_day_cwt": 200.01,
       "prior_day_lb": 2.0001,
-      "range_52w_low_cwt": 157.0,
+      "range_52w_low_cwt": 159.79,
       "range_52w_high_cwt": 200.01,
-      "range_52w_low_lb": 1.57,
+      "range_52w_low_lb": 1.5979,
       "range_52w_high_lb": 2.0001,
       "range_52w_points": 6,
       "chart_hist_cwt": [
@@ -1289,7 +1611,7 @@
         200.01,
         200.01,
         200.01,
-        157.0
+        159.79
       ],
       "chart_hist_lb": [
         2.0001,
@@ -1297,108 +1619,108 @@
         2.0001,
         2.0001,
         2.0001,
-        1.57
+        1.5979
       ],
-      "delta_day_cwt": -43.01,
-      "delta_day_pct": -21.5,
+      "delta_day_cwt": -40.22,
+      "delta_day_pct": -20.11,
       "model": "parametric_seasonal_drift_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 148.45,
-          "p50_cwt": 156.19,
-          "p90_cwt": 163.92,
-          "p10_lb": 1.4845,
-          "p50_lb": 1.5619,
-          "p90_lb": 1.6392
+          "p10_cwt": 151.13,
+          "p50_cwt": 159.0,
+          "p90_cwt": 166.88,
+          "p10_lb": 1.5113,
+          "p50_lb": 1.59,
+          "p90_lb": 1.6688
         },
         "4w": {
-          "p10_cwt": 140.13,
-          "p50_cwt": 155.54,
-          "p90_cwt": 170.94,
-          "p10_lb": 1.4013,
-          "p50_lb": 1.5554,
-          "p90_lb": 1.7094
+          "p10_cwt": 142.78,
+          "p50_cwt": 158.47,
+          "p90_cwt": 174.17,
+          "p10_lb": 1.4278,
+          "p50_lb": 1.5847,
+          "p90_lb": 1.7417
         },
         "13w": {
-          "p10_cwt": 138.66,
-          "p50_cwt": 168.8,
-          "p90_cwt": 198.94,
-          "p10_lb": 1.3866,
-          "p50_lb": 1.688,
-          "p90_lb": 1.9894
+          "p10_cwt": 141.53,
+          "p50_cwt": 172.3,
+          "p90_cwt": 203.07,
+          "p10_lb": 1.4153,
+          "p50_lb": 1.723,
+          "p90_lb": 2.0307
         },
         "26w": {
-          "p10_cwt": 148.32,
-          "p50_cwt": 198.43,
-          "p90_cwt": 248.54,
-          "p10_lb": 1.4832,
-          "p50_lb": 1.9843,
-          "p90_lb": 2.4854
+          "p10_cwt": 151.21,
+          "p50_cwt": 202.3,
+          "p90_cwt": 253.39,
+          "p10_lb": 1.5121,
+          "p50_lb": 2.023,
+          "p90_lb": 2.5339
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 154.06,
-          "p50_cwt": 157.0,
-          "p90_cwt": 159.94,
-          "p10_lb": 1.5406,
-          "p50_lb": 1.57,
-          "p90_lb": 1.5994
+          "p10_cwt": 156.8,
+          "p50_cwt": 159.79,
+          "p90_cwt": 162.78,
+          "p10_lb": 1.568,
+          "p50_lb": 1.5979,
+          "p90_lb": 1.6278
         },
         {
           "week": 4,
-          "p10_cwt": 140.13,
-          "p50_cwt": 155.54,
-          "p90_cwt": 170.94,
-          "p10_lb": 1.4013,
-          "p50_lb": 1.5554,
-          "p90_lb": 1.7094
+          "p10_cwt": 142.78,
+          "p50_cwt": 158.47,
+          "p90_cwt": 174.17,
+          "p10_lb": 1.4278,
+          "p50_lb": 1.5847,
+          "p90_lb": 1.7417
         },
         {
           "week": 8,
-          "p10_cwt": 136.64,
-          "p50_cwt": 158.9,
-          "p90_cwt": 181.16,
-          "p10_lb": 1.3664,
-          "p50_lb": 1.589,
-          "p90_lb": 1.8116
+          "p10_cwt": 139.37,
+          "p50_cwt": 162.07,
+          "p90_cwt": 184.77,
+          "p10_lb": 1.3937,
+          "p50_lb": 1.6207,
+          "p90_lb": 1.8477
         },
         {
           "week": 13,
-          "p10_cwt": 138.66,
-          "p50_cwt": 168.8,
-          "p90_cwt": 198.94,
-          "p10_lb": 1.3866,
-          "p50_lb": 1.688,
-          "p90_lb": 1.9894
+          "p10_cwt": 141.53,
+          "p50_cwt": 172.3,
+          "p90_cwt": 203.07,
+          "p10_lb": 1.4153,
+          "p50_lb": 1.723,
+          "p90_lb": 2.0307
         },
         {
           "week": 17,
-          "p10_cwt": 142.61,
-          "p50_cwt": 179.2,
-          "p90_cwt": 215.8,
-          "p10_lb": 1.4261,
-          "p50_lb": 1.792,
-          "p90_lb": 2.158
+          "p10_cwt": 145.58,
+          "p50_cwt": 182.93,
+          "p90_cwt": 220.29,
+          "p10_lb": 1.4558,
+          "p50_lb": 1.8293,
+          "p90_lb": 2.2029
         },
         {
           "week": 21,
-          "p10_cwt": 146.4,
-          "p50_cwt": 189.38,
-          "p90_cwt": 232.36,
-          "p10_lb": 1.464,
-          "p50_lb": 1.8938,
-          "p90_lb": 2.3236
+          "p10_cwt": 149.39,
+          "p50_cwt": 193.25,
+          "p90_cwt": 237.11,
+          "p10_lb": 1.4939,
+          "p50_lb": 1.9325,
+          "p90_lb": 2.3711
         },
         {
           "week": 26,
-          "p10_cwt": 148.32,
-          "p50_cwt": 198.43,
-          "p90_cwt": 248.54,
-          "p10_lb": 1.4832,
-          "p50_lb": 1.9843,
-          "p90_lb": 2.4854
+          "p10_cwt": 151.21,
+          "p50_cwt": 202.3,
+          "p90_cwt": 253.39,
+          "p10_lb": 1.5121,
+          "p50_lb": 2.023,
+          "p90_lb": 2.5339
         }
       ],
       "priors": {
@@ -1411,16 +1733,16 @@
     "chix_thigh_bonein": {
       "name": "Chicken Thighs Bone-in",
       "source_report": "AMS_3646",
-      "anchor_cwt": 83.39,
-      "anchor_lb": 0.8339,
+      "anchor_cwt": 84.71,
+      "anchor_lb": 0.8471,
       "unit": "cent_lb",
       "history_points": 6,
       "prior_day_cwt": 83.42,
       "prior_day_lb": 0.8342,
       "range_52w_low_cwt": 74.97,
-      "range_52w_high_cwt": 83.42,
+      "range_52w_high_cwt": 84.71,
       "range_52w_low_lb": 0.7497,
-      "range_52w_high_lb": 0.8342,
+      "range_52w_high_lb": 0.8471,
       "range_52w_points": 6,
       "chart_hist_cwt": [
         83.42,
@@ -1428,7 +1750,7 @@
         83.42,
         83.42,
         83.42,
-        83.39
+        84.71
       ],
       "chart_hist_lb": [
         0.8342,
@@ -1436,108 +1758,108 @@
         0.8342,
         0.8342,
         0.8342,
-        0.8339
+        0.8471
       ],
-      "delta_day_cwt": -0.03,
-      "delta_day_pct": -0.04,
+      "delta_day_cwt": 1.29,
+      "delta_day_pct": 1.55,
       "model": "parametric_seasonal_drift_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 78.85,
-          "p50_cwt": 82.96,
-          "p90_cwt": 87.07,
-          "p10_lb": 0.7885,
-          "p50_lb": 0.8296,
-          "p90_lb": 0.8707
+          "p10_cwt": 80.12,
+          "p50_cwt": 84.29,
+          "p90_cwt": 88.47,
+          "p10_lb": 0.8012,
+          "p50_lb": 0.8429,
+          "p90_lb": 0.8847
         },
         "4w": {
-          "p10_cwt": 74.43,
-          "p50_cwt": 82.61,
-          "p90_cwt": 90.8,
-          "p10_lb": 0.7443,
-          "p50_lb": 0.8261,
-          "p90_lb": 0.908
+          "p10_cwt": 75.69,
+          "p50_cwt": 84.01,
+          "p90_cwt": 92.33,
+          "p10_lb": 0.7569,
+          "p50_lb": 0.8401,
+          "p90_lb": 0.9233
         },
         "13w": {
-          "p10_cwt": 73.65,
-          "p50_cwt": 89.66,
-          "p90_cwt": 105.67,
-          "p10_lb": 0.7365,
-          "p50_lb": 0.8966,
-          "p90_lb": 1.0567
+          "p10_cwt": 75.03,
+          "p50_cwt": 91.34,
+          "p90_cwt": 107.65,
+          "p10_lb": 0.7503,
+          "p50_lb": 0.9134,
+          "p90_lb": 1.0765
         },
         "26w": {
-          "p10_cwt": 78.78,
-          "p50_cwt": 105.4,
-          "p90_cwt": 132.01,
-          "p10_lb": 0.7878,
-          "p50_lb": 1.054,
-          "p90_lb": 1.3201
+          "p10_cwt": 80.16,
+          "p50_cwt": 107.25,
+          "p90_cwt": 134.33,
+          "p10_lb": 0.8016,
+          "p50_lb": 1.0725,
+          "p90_lb": 1.3433
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 81.83,
-          "p50_cwt": 83.39,
-          "p90_cwt": 84.95,
-          "p10_lb": 0.8183,
-          "p50_lb": 0.8339,
-          "p90_lb": 0.8495
+          "p10_cwt": 83.12,
+          "p50_cwt": 84.71,
+          "p90_cwt": 86.3,
+          "p10_lb": 0.8312,
+          "p50_lb": 0.8471,
+          "p90_lb": 0.863
         },
         {
           "week": 4,
-          "p10_cwt": 74.43,
-          "p50_cwt": 82.61,
-          "p90_cwt": 90.8,
-          "p10_lb": 0.7443,
-          "p50_lb": 0.8261,
-          "p90_lb": 0.908
+          "p10_cwt": 75.69,
+          "p50_cwt": 84.01,
+          "p90_cwt": 92.33,
+          "p10_lb": 0.7569,
+          "p50_lb": 0.8401,
+          "p90_lb": 0.9233
         },
         {
           "week": 8,
-          "p10_cwt": 72.58,
-          "p50_cwt": 84.4,
-          "p90_cwt": 96.22,
-          "p10_lb": 0.7258,
-          "p50_lb": 0.844,
-          "p90_lb": 0.9622
+          "p10_cwt": 73.88,
+          "p50_cwt": 85.92,
+          "p90_cwt": 97.95,
+          "p10_lb": 0.7388,
+          "p50_lb": 0.8592,
+          "p90_lb": 0.9795
         },
         {
           "week": 13,
-          "p10_cwt": 73.65,
-          "p50_cwt": 89.66,
-          "p90_cwt": 105.67,
-          "p10_lb": 0.7365,
-          "p50_lb": 0.8966,
-          "p90_lb": 1.0567
+          "p10_cwt": 75.03,
+          "p50_cwt": 91.34,
+          "p90_cwt": 107.65,
+          "p10_lb": 0.7503,
+          "p50_lb": 0.9134,
+          "p90_lb": 1.0765
         },
         {
           "week": 17,
-          "p10_cwt": 75.75,
-          "p50_cwt": 95.18,
-          "p90_cwt": 114.62,
-          "p10_lb": 0.7575,
-          "p50_lb": 0.9518,
-          "p90_lb": 1.1462
+          "p10_cwt": 77.18,
+          "p50_cwt": 96.98,
+          "p90_cwt": 116.78,
+          "p10_lb": 0.7718,
+          "p50_lb": 0.9698,
+          "p90_lb": 1.1678
         },
         {
           "week": 21,
-          "p10_cwt": 77.76,
-          "p50_cwt": 100.59,
-          "p90_cwt": 123.42,
-          "p10_lb": 0.7776,
-          "p50_lb": 1.0059,
-          "p90_lb": 1.2342
+          "p10_cwt": 79.2,
+          "p50_cwt": 102.45,
+          "p90_cwt": 125.7,
+          "p10_lb": 0.792,
+          "p50_lb": 1.0245,
+          "p90_lb": 1.257
         },
         {
           "week": 26,
-          "p10_cwt": 78.78,
-          "p50_cwt": 105.4,
-          "p90_cwt": 132.01,
-          "p10_lb": 0.7878,
-          "p50_lb": 1.054,
-          "p90_lb": 1.3201
+          "p10_cwt": 80.16,
+          "p50_cwt": 107.25,
+          "p90_cwt": 134.33,
+          "p10_lb": 0.8016,
+          "p50_lb": 1.0725,
+          "p90_lb": 1.3433
         }
       ],
       "priors": {
@@ -1550,15 +1872,15 @@
     "chix_legs": {
       "name": "Chicken Leg Quarters Bulk",
       "source_report": "AMS_3646",
-      "anchor_cwt": 52.81,
-      "anchor_lb": 0.5281,
+      "anchor_cwt": 54.22,
+      "anchor_lb": 0.5422,
       "unit": "cent_lb",
       "history_points": 6,
       "prior_day_cwt": 59.29,
       "prior_day_lb": 0.5929,
-      "range_52w_low_cwt": 52.81,
+      "range_52w_low_cwt": 54.06,
       "range_52w_high_cwt": 59.29,
-      "range_52w_low_lb": 0.5281,
+      "range_52w_low_lb": 0.5406,
       "range_52w_high_lb": 0.5929,
       "range_52w_points": 6,
       "chart_hist_cwt": [
@@ -1567,7 +1889,7 @@
         59.29,
         59.29,
         59.29,
-        52.81
+        54.22
       ],
       "chart_hist_lb": [
         0.5929,
@@ -1575,108 +1897,108 @@
         0.5929,
         0.5929,
         0.5929,
-        0.5281
+        0.5422
       ],
-      "delta_day_cwt": -6.48,
-      "delta_day_pct": -10.93,
+      "delta_day_cwt": -5.07,
+      "delta_day_pct": -8.55,
       "model": "parametric_seasonal_drift_v1",
       "horizons": {
         "1w": {
-          "p10_cwt": 49.6,
-          "p50_cwt": 52.53,
-          "p90_cwt": 55.45,
-          "p10_lb": 0.496,
-          "p50_lb": 0.5253,
-          "p90_lb": 0.5545
+          "p10_cwt": 50.94,
+          "p50_cwt": 53.94,
+          "p90_cwt": 56.95,
+          "p10_lb": 0.5094,
+          "p50_lb": 0.5394,
+          "p90_lb": 0.5695
         },
         "4w": {
-          "p10_cwt": 46.45,
-          "p50_cwt": 52.28,
-          "p90_cwt": 58.1,
-          "p10_lb": 0.4645,
-          "p50_lb": 0.5228,
-          "p90_lb": 0.581
+          "p10_cwt": 47.75,
+          "p50_cwt": 53.73,
+          "p90_cwt": 59.72,
+          "p10_lb": 0.4775,
+          "p50_lb": 0.5373,
+          "p90_lb": 0.5972
         },
         "13w": {
-          "p10_cwt": 45.26,
-          "p50_cwt": 56.64,
-          "p90_cwt": 68.02,
-          "p10_lb": 0.4526,
-          "p50_lb": 0.5664,
-          "p90_lb": 0.6802
+          "p10_cwt": 46.61,
+          "p50_cwt": 58.32,
+          "p90_cwt": 70.04,
+          "p10_lb": 0.4661,
+          "p50_lb": 0.5832,
+          "p90_lb": 0.7004
         },
         "26w": {
-          "p10_cwt": 47.55,
-          "p50_cwt": 66.42,
-          "p90_cwt": 85.29,
-          "p10_lb": 0.4755,
-          "p50_lb": 0.6642,
-          "p90_lb": 0.8529
+          "p10_cwt": 48.9,
+          "p50_cwt": 68.31,
+          "p90_cwt": 87.72,
+          "p10_lb": 0.489,
+          "p50_lb": 0.6831,
+          "p90_lb": 0.8772
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 51.7,
-          "p50_cwt": 52.81,
-          "p90_cwt": 53.92,
-          "p10_lb": 0.517,
-          "p50_lb": 0.5281,
-          "p90_lb": 0.5392
+          "p10_cwt": 53.08,
+          "p50_cwt": 54.22,
+          "p90_cwt": 55.36,
+          "p10_lb": 0.5308,
+          "p50_lb": 0.5422,
+          "p90_lb": 0.5536
         },
         {
           "week": 4,
-          "p10_cwt": 46.45,
-          "p50_cwt": 52.28,
-          "p90_cwt": 58.1,
-          "p10_lb": 0.4645,
-          "p50_lb": 0.5228,
-          "p90_lb": 0.581
+          "p10_cwt": 47.75,
+          "p50_cwt": 53.73,
+          "p90_cwt": 59.72,
+          "p10_lb": 0.4775,
+          "p50_lb": 0.5373,
+          "p90_lb": 0.5972
         },
         {
           "week": 8,
-          "p10_cwt": 44.96,
-          "p50_cwt": 53.37,
-          "p90_cwt": 61.78,
-          "p10_lb": 0.4496,
-          "p50_lb": 0.5337,
-          "p90_lb": 0.6178
+          "p10_cwt": 46.26,
+          "p50_cwt": 54.91,
+          "p90_cwt": 63.56,
+          "p10_lb": 0.4626,
+          "p50_lb": 0.5491,
+          "p90_lb": 0.6356
         },
         {
           "week": 13,
-          "p10_cwt": 45.26,
-          "p50_cwt": 56.64,
-          "p90_cwt": 68.02,
-          "p10_lb": 0.4526,
-          "p50_lb": 0.5664,
-          "p90_lb": 0.6802
+          "p10_cwt": 46.61,
+          "p50_cwt": 58.32,
+          "p90_cwt": 70.04,
+          "p10_lb": 0.4661,
+          "p50_lb": 0.5832,
+          "p90_lb": 0.7004
         },
         {
           "week": 17,
-          "p10_cwt": 46.28,
-          "p50_cwt": 60.09,
-          "p90_cwt": 73.89,
-          "p10_lb": 0.4628,
-          "p50_lb": 0.6009,
-          "p90_lb": 0.7389
+          "p10_cwt": 47.66,
+          "p50_cwt": 61.88,
+          "p90_cwt": 76.09,
+          "p10_lb": 0.4766,
+          "p50_lb": 0.6188,
+          "p90_lb": 0.7609
         },
         {
           "week": 21,
-          "p10_cwt": 47.25,
-          "p50_cwt": 63.45,
-          "p90_cwt": 79.65,
-          "p10_lb": 0.4725,
-          "p50_lb": 0.6345,
-          "p90_lb": 0.7965
+          "p10_cwt": 48.64,
+          "p50_cwt": 65.32,
+          "p90_cwt": 81.99,
+          "p10_lb": 0.4864,
+          "p50_lb": 0.6532,
+          "p90_lb": 0.8199
         },
         {
           "week": 26,
-          "p10_cwt": 47.55,
-          "p50_cwt": 66.42,
-          "p90_cwt": 85.29,
-          "p10_lb": 0.4755,
-          "p50_lb": 0.6642,
-          "p90_lb": 0.8529
+          "p10_cwt": 48.9,
+          "p50_cwt": 68.31,
+          "p90_cwt": 87.72,
+          "p10_lb": 0.489,
+          "p50_lb": 0.6831,
+          "p90_lb": 0.8772
         }
       ],
       "priors": {
@@ -1689,15 +2011,15 @@
     "chix_msc": {
       "name": "Chicken MSC 15-20% Fat Content",
       "source_report": "AMS_3646",
-      "anchor_cwt": 22.35,
-      "anchor_lb": 0.2235,
+      "anchor_cwt": 22.34,
+      "anchor_lb": 0.2234,
       "unit": "cent_lb",
       "history_points": 6,
       "prior_day_cwt": 25.0,
       "prior_day_lb": 0.25,
-      "range_52w_low_cwt": 22.35,
+      "range_52w_low_cwt": 22.34,
       "range_52w_high_cwt": 25.0,
-      "range_52w_low_lb": 0.2235,
+      "range_52w_low_lb": 0.2234,
       "range_52w_high_lb": 0.25,
       "range_52w_points": 6,
       "chart_hist_cwt": [
@@ -1706,7 +2028,7 @@
         25.0,
         25.0,
         25.0,
-        22.35
+        22.34
       ],
       "chart_hist_lb": [
         0.25,
@@ -1714,108 +2036,108 @@
         0.25,
         0.25,
         0.25,
-        0.2235
+        0.2234
       ],
-      "delta_day_cwt": -2.65,
-      "delta_day_pct": -10.6,
+      "delta_day_cwt": -2.66,
+      "delta_day_pct": -10.64,
       "model": "parametric_seasonal_drift_v1",
       "horizons": {
         "1w": {
           "p10_cwt": 20.87,
-          "p50_cwt": 22.25,
-          "p90_cwt": 23.63,
+          "p50_cwt": 22.24,
+          "p90_cwt": 23.62,
           "p10_lb": 0.2087,
-          "p50_lb": 0.2225,
-          "p90_lb": 0.2363
+          "p50_lb": 0.2224,
+          "p90_lb": 0.2362
         },
         "4w": {
-          "p10_cwt": 19.41,
-          "p50_cwt": 22.16,
-          "p90_cwt": 24.9,
-          "p10_lb": 0.1941,
-          "p50_lb": 0.2216,
-          "p90_lb": 0.249
+          "p10_cwt": 19.42,
+          "p50_cwt": 22.17,
+          "p90_cwt": 24.91,
+          "p10_lb": 0.1942,
+          "p50_lb": 0.2217,
+          "p90_lb": 0.2491
         },
         "13w": {
-          "p10_cwt": 18.36,
-          "p50_cwt": 23.64,
-          "p90_cwt": 28.91,
-          "p10_lb": 0.1836,
-          "p50_lb": 0.2364,
-          "p90_lb": 0.2891
+          "p10_cwt": 18.4,
+          "p50_cwt": 23.68,
+          "p90_cwt": 28.97,
+          "p10_lb": 0.184,
+          "p50_lb": 0.2368,
+          "p90_lb": 0.2897
         },
         "26w": {
-          "p10_cwt": 18.45,
-          "p50_cwt": 26.96,
-          "p90_cwt": 35.47,
-          "p10_lb": 0.1845,
-          "p50_lb": 0.2696,
-          "p90_lb": 0.3547
+          "p10_cwt": 18.47,
+          "p50_cwt": 26.99,
+          "p90_cwt": 35.51,
+          "p10_lb": 0.1847,
+          "p50_lb": 0.2699,
+          "p90_lb": 0.3551
         }
       },
       "curve": [
         {
           "week": 0,
-          "p10_cwt": 21.83,
-          "p50_cwt": 22.35,
-          "p90_cwt": 22.87,
-          "p10_lb": 0.2183,
-          "p50_lb": 0.2235,
-          "p90_lb": 0.2287
+          "p10_cwt": 21.82,
+          "p50_cwt": 22.34,
+          "p90_cwt": 22.86,
+          "p10_lb": 0.2182,
+          "p50_lb": 0.2234,
+          "p90_lb": 0.2286
         },
         {
           "week": 4,
-          "p10_cwt": 19.41,
-          "p50_cwt": 22.16,
-          "p90_cwt": 24.9,
-          "p10_lb": 0.1941,
-          "p50_lb": 0.2216,
-          "p90_lb": 0.249
+          "p10_cwt": 19.42,
+          "p50_cwt": 22.17,
+          "p90_cwt": 24.91,
+          "p10_lb": 0.1942,
+          "p50_lb": 0.2217,
+          "p90_lb": 0.2491
         },
         {
           "week": 8,
-          "p10_cwt": 18.58,
-          "p50_cwt": 22.52,
-          "p90_cwt": 26.47,
-          "p10_lb": 0.1858,
-          "p50_lb": 0.2252,
-          "p90_lb": 0.2647
+          "p10_cwt": 18.6,
+          "p50_cwt": 22.55,
+          "p90_cwt": 26.5,
+          "p10_lb": 0.186,
+          "p50_lb": 0.2255,
+          "p90_lb": 0.265
         },
         {
           "week": 13,
-          "p10_cwt": 18.36,
-          "p50_cwt": 23.64,
-          "p90_cwt": 28.91,
-          "p10_lb": 0.1836,
-          "p50_lb": 0.2364,
-          "p90_lb": 0.2891
+          "p10_cwt": 18.4,
+          "p50_cwt": 23.68,
+          "p90_cwt": 28.97,
+          "p10_lb": 0.184,
+          "p50_lb": 0.2368,
+          "p90_lb": 0.2897
         },
         {
           "week": 17,
-          "p10_cwt": 18.48,
-          "p50_cwt": 24.81,
-          "p90_cwt": 31.14,
-          "p10_lb": 0.1848,
-          "p50_lb": 0.2481,
-          "p90_lb": 0.3114
+          "p10_cwt": 18.52,
+          "p50_cwt": 24.86,
+          "p90_cwt": 31.21,
+          "p10_lb": 0.1852,
+          "p50_lb": 0.2486,
+          "p90_lb": 0.3121
         },
         {
           "week": 21,
-          "p10_cwt": 18.59,
-          "p50_cwt": 25.96,
-          "p90_cwt": 33.32,
-          "p10_lb": 0.1859,
-          "p50_lb": 0.2596,
-          "p90_lb": 0.3332
+          "p10_cwt": 18.63,
+          "p50_cwt": 26.0,
+          "p90_cwt": 33.38,
+          "p10_lb": 0.1863,
+          "p50_lb": 0.26,
+          "p90_lb": 0.3338
         },
         {
           "week": 26,
-          "p10_cwt": 18.45,
-          "p50_cwt": 26.96,
-          "p90_cwt": 35.47,
-          "p10_lb": 0.1845,
-          "p50_lb": 0.2696,
-          "p90_lb": 0.3547
+          "p10_cwt": 18.47,
+          "p50_cwt": 26.99,
+          "p90_cwt": 35.51,
+          "p10_lb": 0.1847,
+          "p50_lb": 0.2699,
+          "p90_lb": 0.3551
         }
       ],
       "priors": {
@@ -1824,18 +2146,292 @@
         "seasonality_amp": 0.1,
         "seasonality_peak_doy": 180
       }
+    },
+    "turk_breast_bs": {
+      "name": "Turkey Breast B/S Tom (Fresh)",
+      "source_report": "AMS_3647",
+      "anchor_cwt": 295.0,
+      "anchor_lb": 2.95,
+      "unit": "cent_lb",
+      "history_points": 6,
+      "prior_day_cwt": 490.0,
+      "prior_day_lb": 4.9,
+      "range_52w_low_cwt": 295.0,
+      "range_52w_high_cwt": 537.5,
+      "range_52w_low_lb": 2.95,
+      "range_52w_high_lb": 5.375,
+      "range_52w_points": 6,
+      "chart_hist_cwt": [
+        490.0,
+        490.0,
+        490.0,
+        490.0,
+        490.0,
+        295.0
+      ],
+      "chart_hist_lb": [
+        4.9,
+        4.9,
+        4.9,
+        4.9,
+        4.9,
+        2.95
+      ],
+      "delta_day_cwt": -195.0,
+      "delta_day_pct": -39.8,
+      "model": "parametric_seasonal_drift_v1",
+      "horizons": {
+        "1w": {
+          "p10_cwt": 278.92,
+          "p50_cwt": 291.56,
+          "p90_cwt": 304.19,
+          "p10_lb": 2.7892,
+          "p50_lb": 2.9156,
+          "p90_lb": 3.0419
+        },
+        "4w": {
+          "p10_cwt": 253.98,
+          "p50_cwt": 278.08,
+          "p90_cwt": 302.18,
+          "p10_lb": 2.5398,
+          "p50_lb": 2.7808,
+          "p90_lb": 3.0218
+        },
+        "13w": {
+          "p10_cwt": 191.79,
+          "p50_cwt": 227.3,
+          "p90_cwt": 262.82,
+          "p10_lb": 1.9179,
+          "p50_lb": 2.273,
+          "p90_lb": 2.6282
+        },
+        "26w": {
+          "p10_cwt": 167.19,
+          "p50_cwt": 214.61,
+          "p90_cwt": 262.03,
+          "p10_lb": 1.6719,
+          "p50_lb": 2.1461,
+          "p90_lb": 2.6203
+        }
+      },
+      "curve": [
+        {
+          "week": 0,
+          "p10_cwt": 290.17,
+          "p50_cwt": 295.0,
+          "p90_cwt": 299.83,
+          "p10_lb": 2.9017,
+          "p50_lb": 2.95,
+          "p90_lb": 2.9983
+        },
+        {
+          "week": 4,
+          "p10_cwt": 253.98,
+          "p50_cwt": 278.08,
+          "p90_cwt": 302.18,
+          "p10_lb": 2.5398,
+          "p50_lb": 2.7808,
+          "p90_lb": 3.0218
+        },
+        {
+          "week": 8,
+          "p10_cwt": 224.15,
+          "p50_cwt": 255.47,
+          "p90_cwt": 286.78,
+          "p10_lb": 2.2415,
+          "p50_lb": 2.5547,
+          "p90_lb": 2.8678
+        },
+        {
+          "week": 13,
+          "p10_cwt": 191.79,
+          "p50_cwt": 227.3,
+          "p90_cwt": 262.82,
+          "p10_lb": 1.9179,
+          "p50_lb": 2.273,
+          "p90_lb": 2.6282
+        },
+        {
+          "week": 17,
+          "p10_cwt": 173.58,
+          "p50_cwt": 211.34,
+          "p90_cwt": 249.1,
+          "p10_lb": 1.7358,
+          "p50_lb": 2.1134,
+          "p90_lb": 2.491
+        },
+        {
+          "week": 21,
+          "p10_cwt": 164.7,
+          "p50_cwt": 205.51,
+          "p90_cwt": 246.33,
+          "p10_lb": 1.647,
+          "p50_lb": 2.0551,
+          "p90_lb": 2.4633
+        },
+        {
+          "week": 26,
+          "p10_cwt": 167.19,
+          "p50_cwt": 214.61,
+          "p90_cwt": 262.03,
+          "p10_lb": 1.6719,
+          "p50_lb": 2.1461,
+          "p90_lb": 2.6203
+        }
+      ],
+      "priors": {
+        "drift_annual": 0.04,
+        "vol_monthly": 0.07,
+        "seasonality_amp": 0.2,
+        "seasonality_peak_doy": 305
+      }
+    },
+    "turk_thigh_bs": {
+      "name": "Turkey Thigh Meat Boneless Skinless (Fresh)",
+      "source_report": "AMS_3647",
+      "anchor_cwt": 121.0,
+      "anchor_lb": 1.21,
+      "unit": "cent_lb",
+      "history_points": 5,
+      "prior_day_cwt": 244.8,
+      "prior_day_lb": 2.448,
+      "range_52w_low_cwt": 121.0,
+      "range_52w_high_cwt": 291.0,
+      "range_52w_low_lb": 1.21,
+      "range_52w_high_lb": 2.91,
+      "range_52w_points": 5,
+      "chart_hist_cwt": [
+        244.8,
+        244.8,
+        244.8,
+        244.8,
+        244.8,
+        121.0
+      ],
+      "chart_hist_lb": [
+        2.448,
+        2.448,
+        2.448,
+        2.448,
+        2.448,
+        1.21
+      ],
+      "delta_day_cwt": -123.8,
+      "delta_day_pct": -50.57,
+      "model": "parametric_seasonal_drift_v1",
+      "horizons": {
+        "1w": {
+          "p10_cwt": 113.96,
+          "p50_cwt": 119.9,
+          "p90_cwt": 125.84,
+          "p10_lb": 1.1396,
+          "p50_lb": 1.199,
+          "p90_lb": 1.2584
+        },
+        "4w": {
+          "p10_cwt": 104.15,
+          "p50_cwt": 115.6,
+          "p90_cwt": 127.05,
+          "p10_lb": 1.0415,
+          "p50_lb": 1.156,
+          "p90_lb": 1.2705
+        },
+        "13w": {
+          "p10_cwt": 81.67,
+          "p50_cwt": 99.43,
+          "p90_cwt": 117.18,
+          "p10_lb": 0.8167,
+          "p50_lb": 0.9943,
+          "p90_lb": 1.1718
+        },
+        "26w": {
+          "p10_cwt": 71.33,
+          "p50_cwt": 95.42,
+          "p90_cwt": 119.52,
+          "p10_lb": 0.7133,
+          "p50_lb": 0.9542,
+          "p90_lb": 1.1952
+        }
+      },
+      "curve": [
+        {
+          "week": 0,
+          "p10_cwt": 118.74,
+          "p50_cwt": 121.0,
+          "p90_cwt": 123.26,
+          "p10_lb": 1.1874,
+          "p50_lb": 1.21,
+          "p90_lb": 1.2326
+        },
+        {
+          "week": 4,
+          "p10_cwt": 104.15,
+          "p50_cwt": 115.6,
+          "p90_cwt": 127.05,
+          "p10_lb": 1.0415,
+          "p50_lb": 1.156,
+          "p90_lb": 1.2705
+        },
+        {
+          "week": 8,
+          "p10_cwt": 93.21,
+          "p50_cwt": 108.39,
+          "p90_cwt": 123.57,
+          "p10_lb": 0.9321,
+          "p50_lb": 1.0839,
+          "p90_lb": 1.2357
+        },
+        {
+          "week": 13,
+          "p10_cwt": 81.67,
+          "p50_cwt": 99.43,
+          "p90_cwt": 117.18,
+          "p10_lb": 0.8167,
+          "p50_lb": 0.9943,
+          "p90_lb": 1.1718
+        },
+        {
+          "week": 17,
+          "p10_cwt": 75.09,
+          "p50_cwt": 94.36,
+          "p90_cwt": 113.63,
+          "p10_lb": 0.7509,
+          "p50_lb": 0.9436,
+          "p90_lb": 1.1363
+        },
+        {
+          "week": 21,
+          "p10_cwt": 71.52,
+          "p50_cwt": 92.52,
+          "p90_cwt": 113.52,
+          "p10_lb": 0.7152,
+          "p50_lb": 0.9252,
+          "p90_lb": 1.1352
+        },
+        {
+          "week": 26,
+          "p10_cwt": 71.33,
+          "p50_cwt": 95.42,
+          "p90_cwt": 119.52,
+          "p10_lb": 0.7133,
+          "p50_lb": 0.9542,
+          "p90_lb": 1.1952
+        }
+      ],
+      "priors": {
+        "drift_annual": 0.03,
+        "vol_monthly": 0.08,
+        "seasonality_amp": 0.15,
+        "seasonality_peak_doy": 305
+      }
     }
   },
   "skipped": [
-    "65CL",
     "insides",
     "flats",
     "eyes",
-    "pork_trim_42",
     "pork_72_fzn",
     "pork_42_fzn",
-    "beef_knuckle",
-    "turk_breast_bs",
-    "turk_thigh_bs"
+    "beef_knuckle"
   ]
 }
